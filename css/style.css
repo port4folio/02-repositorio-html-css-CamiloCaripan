@@ -1,0 +1,26 @@
+header {
+    background-color: rgb(0, 0, 0) ;
+}
+
+h1{
+    color: aqua;
+}
+
+nav ul{
+    color: aliceblue;
+    display: flex;
+}
+
+nav li{
+    color: azure;
+    padding: 10px;
+}
+
+a {
+    color: aliceblue;
+
+}
+
+li:hover {
+    background-color: blue;
+}
